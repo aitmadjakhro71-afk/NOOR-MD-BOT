@@ -1,0 +1,194 @@
+*{
+  "session:923001112233": {
+    "autovv": true
+  },
+  "global": {
+    "knownPrivateJids": [
+      "923009998877@s.whatsapp.net"
+    ]
+  },
+  "session:923213512243": {
+    "botName": "Aitmad MD",
+    "brand": {
+      "name": "Aitmad MD",
+      "ownerName": "اعتماد",
+      "owner": "923213512243"
+    },
+    "knownPrivateJids": [
+      "120363411244999199@newsletter",
+      "120363409940925458@newsletter",
+      "120363430819412714@newsletter",
+      "120363317577418192@newsletter",
+      "120363429662971001@newsletter",
+      "125031581544646@lid",
+      "120363414023355759@newsletter",
+      "120363430591153134@newsletter",
+      "120363430976835108@newsletter",
+      "120363414421968417@newsletter",
+      "120363404539702780@newsletter",
+      "120363429686066526@newsletter",
+      "120363433867478738@newsletter",
+      "120363419637795194@newsletter",
+      "120363411480376817@newsletter",
+      "120363433562476038@newsletter",
+      "120363431913895899@newsletter",
+      "120363418542145010@newsletter",
+      "273882229567720@lid",
+      "120363407511472969@newsletter",
+      "120363431981785819@newsletter",
+      "120363419016969410@newsletter",
+      "120363407510749622@newsletter",
+      "120363431617074285@newsletter",
+      "120363412259265847@newsletter",
+      "120363410391314646@newsletter",
+      "179972685709564@lid",
+      "120363192407211716@newsletter",
+      "120363371696005259@newsletter",
+      "120363421489449535@newsletter",
+      "120363172485933238@newsletter",
+      "103951663951963@lid",
+      "120363429984100661@newsletter",
+      "120363405321848768@newsletter",
+      "120363419814036958@newsletter",
+      "17335091990705@lid",
+      "120363419618664787@newsletter",
+      "120363230090465542@newsletter",
+      "120363422866363276@newsletter",
+      "120363430875961531@newsletter",
+      "120363426742898388@newsletter",
+      "120363407571099651@newsletter",
+      "120363273835456491@newsletter",
+      "120363405921199455@newsletter",
+      "120363320189839042@newsletter",
+      "120363414532422488@newsletter",
+      "120363411002493366@newsletter",
+      "120363428381664685@newsletter",
+      "120363412604118918@newsletter",
+      "120363417292723609@newsletter",
+      "120363420234801958@newsletter",
+      "120363431124302760@newsletter",
+      "95657863942275@lid",
+      "120363414146747659@newsletter",
+      "120363411444431015@newsletter",
+      "120363429963339887@newsletter",
+      "120363413831812774@newsletter",
+      "120363408567935106@newsletter",
+      "120363428825671934@newsletter",
+      "120363415709694962@newsletter",
+      "120363430198787421@newsletter",
+      "120363423160713797@newsletter",
+      "120363430681906279@newsletter",
+      "120363419138716304@newsletter",
+      "120363394615452882@newsletter",
+      "120363402591161310@newsletter",
+      "120363426681050222@newsletter",
+      "120363410453215295@newsletter",
+      "120363431289814889@newsletter",
+      "120363409894293940@newsletter",
+      "210698965655704@lid",
+      "253429679141106@lid",
+      "122643411898523@lid",
+      "120363424142649995@newsletter",
+      "120363406139744186@newsletter",
+      "120363375427625764@newsletter",
+      "120363414773165946@newsletter",
+      "120363412267651282@newsletter",
+      "120363431722683096@newsletter",
+      "120363429072198159@newsletter",
+      "120363414400472147@newsletter",
+      "120363413400955369@newsletter",
+      "120363428580813645@newsletter",
+      "120363406379181394@newsletter",
+      "120363426009139654@newsletter",
+      "120363406680020761@newsletter",
+      "120363428002533782@newsletter",
+      "120363408775844294@newsletter",
+      "120363411119956920@newsletter",
+      "120363426146386362@newsletter",
+      "78409644400844@lid",
+      "120363410531754350@newsletter"
+    ],
+    "autorecording": true,
+    "autostatusview": false,
+    "antistatus": false,
+    "autostatuslike": false
+  },
+  "session:923413361897": {
+    "botName": "NOOR-MD BOT",
+    "ownerName": "Noor",
+    "brand": {
+      "name": "NOOR-MD BOT",
+      "ownerName": "Noor",
+      "owner": "923413361897"
+    },
+    "knownPrivateJids": [
+      "263668814102695@lid",
+      "120363430573249831@newsletter",
+      "98655818240072@lid",
+      "120363400318546224@newsletter",
+      "17335091990705@lid",
+      "36413269622856@lid",
+      "120363429773547905@newsletter"
+    ],
+    "autoreact": false,
+    "antistatus": false,
+    "autostatuslike": false,
+    "autostatusview": false
+  },
+  "120363415795884584@g.us": {
+    "antilink": true
+  },
+  "session:923273004920": {
+    "botName": "AITMAD-MD BOT",
+    "ownerName": "اعتماد",
+    "brand": {
+      "name": "AITMAD-MD BOT",
+      "ownerName": "اعتماد",
+      "owner": "923273004920"
+    }
+  },
+  "session:9203273004920": {
+    "botName": "AITMAD-MD BOT",
+    "ownerName": "اعتماد",
+    "brand": {
+      "name": "AITMAD-MD BOT",
+      "ownerName": "اعتماد",
+      "owner": "9203273004920"
+    }
+  },
+  "session:923422135236": {
+    "botName": "Waheed MD BOT",
+    "ownerName": "Waheed",
+    "brand": {
+      "name": "Waheed MD BOT",
+      "ownerName": "Waheed",
+      "owner": "923422135236"
+    },
+    "knownPrivateJids": [
+      "263668814102695@lid",
+      "146695262355515@lid",
+      "122643411898523@lid",
+      "72555587194988@lid",
+      "251260401889486@lid",
+      "172146936524879@lid",
+      "76476305170506@lid",
+      "263462622130422@lid",
+      "17889193152651@lid"
+    ],
+    "autostatusview": false,
+    "autostatuslike": false,
+    "antistatus": false
+  },
+  "120363428865948084@g.us": {
+    "antilink": true,
+    "welcome": true
+  },
+  "session:923413939530": {
+    "botName": "Sajjad",
+    "brand": {
+      "name": "Sajjad",
+      "ownerName": "اعتماد",
+      "owner": "923413939530"
+    }
+  }
+}
