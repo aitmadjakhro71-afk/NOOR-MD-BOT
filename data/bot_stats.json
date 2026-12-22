@@ -1,0 +1,69 @@
+{
+  "messages": {
+    "total": 5248,
+    "received": 3754,
+    "sent": 1494
+  },
+  "viewOnce": {
+    "total": 5,
+    "saved": 0,
+    "failed": 5,
+    "photos": 1,
+    "videos": 0,
+    "voices": 4
+  },
+  "recentViewOnce": [
+    {
+      "id": "AC88A71FF23AAB3889EF5A9A04965949",
+      "sessionId": "923213512243",
+      "sender": "923213512243",
+      "chatType": "Private",
+      "mediaType": "photo",
+      "status": "Not Saved",
+      "time": "2026-12-18T07:41:47.452Z"
+    },
+    {
+      "id": "ACC4AC03D9A814984108FACF89B5572C",
+      "sessionId": "923213512243",
+      "sender": "125031581544646",
+      "chatType": "Private",
+      "mediaType": "voice",
+      "status": "Not Saved",
+      "time": "2026-12-18T07:41:47.445Z"
+    },
+    {
+      "id": "AC8AA1410456A70EE935B21A0C8993F0",
+      "sessionId": "923213512243",
+      "sender": "923213512243",
+      "chatType": "Private",
+      "mediaType": "voice",
+      "status": "Not Saved",
+      "time": "2026-12-18T07:41:47.423Z"
+    },
+    {
+      "id": "AC8D925B981B888801DB1EB1D6546BB5",
+      "sessionId": "923213512243",
+      "sender": "32835712868584",
+      "chatType": "Private",
+      "mediaType": "voice",
+      "status": "Not Saved",
+      "time": "2026-12-18T07:41:34.896Z"
+    },
+    {
+      "id": "AC7C5DF240BDB3FA5B4CECA0956ECCB1",
+      "sessionId": "923213512243",
+      "sender": "923213512243",
+      "chatType": "Private",
+      "mediaType": "voice",
+      "status": "Not Saved",
+      "time": "2026-12-18T07:41:12.970Z"
+    }
+  ],
+  "statusStats": {
+    "viewed": 0,
+    "liked": 0,
+    "cached": 0,
+    "recovered": 0,
+    "failed": 0
+  }
+}
