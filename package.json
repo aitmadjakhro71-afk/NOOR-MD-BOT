@@ -1,0 +1,25 @@
+{
+  "name": "aitmad-md-bot",
+  "version": "2.0.0",
+  "description": "AITMAD MD Modular WhatsApp Multi-Device Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "verify": "node verify.js"
+  },
+  "dependencies": {
+    "@hapi/boom": "^10.0.1",
+    "@whiskeysockets/baileys": "^6.7.16",
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7",
+    "edge-tts": "^1.0.1",
+    "form-data": "^4.0.1",
+    "msedge-tts": "^2.0.4",
+    "pino": "^9.14.0",
+    "shadow-bailys": "file:./shadow-bailys-main",
+    "yt-search": "^2.12.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
