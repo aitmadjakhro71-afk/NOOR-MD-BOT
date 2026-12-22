@@ -1,0 +1,24 @@
+{
+  "name": "shadow-bailys",
+  "version": "1.0.0",
+  "description": "Shadow's Baileys compatibility layer with consent-gated channel opt-in",
+  "main": "index.js",
+  "license": "MIT",
+  "keywords": [
+    "baileys",
+    "whatsapp",
+    "pairing"
+  ],
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.0.0-rc14"
+  },
+  "exports": {
+    ".": {
+      "import": "./index.mjs",
+      "require": "./index.js"
+    }
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
